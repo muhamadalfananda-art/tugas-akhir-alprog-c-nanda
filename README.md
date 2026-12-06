@@ -59,7 +59,7 @@ Setiap barang memiliki informasi:
 
 Berikut merupakan tampilan program WarrantyTrack saat dijalankan melalui terminal.
 
-![Tampilan Program](docs/gambar-tampilan-program.png.png)
+![Tampilan Program](gambar-tampilan-program.png.png)
 
 ## Batasan Program
 
