@@ -3,4 +3,9 @@
 *.out
 build/
 bin/
+.vscode/*.exe
+*.o
+*.out
+build/
+bin/
 .vscode/
