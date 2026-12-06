@@ -65,7 +65,14 @@ Program WarrantyTrack menggunakan beberapa algoritma untuk mengelola data barang
 4. **Pengurutan Data:** Program mengurutkan barang berdasarkan tanggal akhir garansi menggunakan algoritma Bubble Sort.
 5. **Pencarian Data:** Program mencari barang berdasarkan nama menggunakan algoritma Linear Search.
 
-## 7. Pseudocode Program
+## 7. FlowChart Program
+
+Berikut merupakan flowchart yang menggambarkan
+alur kerja program WarrantyTrack dari awal hingga selesai.
+
+![Flowchart WarrantyTrack](flowchart-warrantytrack.png)
+
+## 8. Pseudocode Program
 
 Berikut merupakan gambaran langkah-langkah kerja program WarrantyTrack:
 
