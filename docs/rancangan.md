@@ -42,7 +42,7 @@ Program menggunakan beberapa fungsi untuk membagi proses agar kode lebih terstru
 5. 'urutkanData()' untuk mengurutkan data berdasarkan tanggal akhir garansi menggunakan Bubble Sort.
 6. 'cariData()' untuk mencari barang menggunakan Linear Search.
 
-## 5. Rancangan Data
+## 5. Detail Struktur Data
 
 Rancangan data pada program WarrantyTrack menggunakan struct untuk menyimpan informasi barang elektronik. Setiap barang memiliki beberapa atribut sebagai berikut:
 
@@ -88,3 +88,21 @@ Berikut merupakan gambaran langkah-langkah kerja program WarrantyTrack:
 10. Jika pengguna memilih menu keluar, program menampilkan pesan bahwa program telah selesai.
 11. Jika pengguna memilih menu selain keluar, program kembali menampilkan menu utama.
 12. Selesai.
+
+## 9. Progres Pengerjaan
+
+Pada tahap awal, program telah dibuat dengan fitur utama berupa
+penambahan data barang, menampilkan data, pengecekan status garansi,
+pengurutan data menggunakan Bubble Sort, dan pencarian menggunakan
+Linear Search.
+
+Pengembangan dilakukan secara bertahap dengan menguji setiap fitur
+sebelum melanjutkan ke fitur berikutnya.
+
+## 10. Kendala dan Upaya Perbaikan
+
+Salah satu kendala selama pengerjaan adalah proses pengolahan tanggal
+garansi agar dapat dibandingkan dan diurutkan dengan benar.
+
+Upaya perbaikannya adalah menggunakan format tanggal YYYYMMDD
+sehingga tanggal dapat dibandingkan berdasarkan nilai angkanya.

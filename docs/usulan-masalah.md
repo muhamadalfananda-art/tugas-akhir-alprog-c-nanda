@@ -20,12 +20,22 @@ Permasalahan tersebut juga saya alami ketika menggunakan beberapa baarang elektr
 
 3. Belum tersedia pencatatan sederhana yang dapat menyimpan informasi barang elektronik beserta tanggal berakhirnya masa garansi dalam satu tempat.
 
-## 4. Solusi yang Diusulkan
+## 4. Pengguna
+
+Pengguna Program
+Pengguna utama program WarrantyTrack adalah orang yang memiliki beberapa barang elektronik dan ingin mencatat serta memantau masa garansi barang-barang tersebut.
+
+## 5. Batasan
+
+Rencana Data
+Data yang akan disimpan meliputi nama barang, merek, tanggal pembelian, harga, dan tanggal akhir garansi. Data disimpan menggunakan array of struct.
+
+## 6. Solusi yang Diusulkan
 
 Solusi yang diusulkan adalah membuat program WarrantyTrack menggunakan bahasa C. Program ini digunakan untuk mencatat informasi barang elektronik, seperti nama barang, merek, tanggal pembelian, harga, dan tanggal akhir garansi.
 
 Program ini juga menyediakan fitur untuk menampilkan seluruh data barang, memeriksa status garansi, mengurutkan barang berdasarkan tanggal akhir garansi, serta mencari barang berdasarkan namanya.
 
-## 5. Manfaat Program
+## 7. Manfaat Program
 
 Program WarrantyTrack diharapkan dapat membantu pengguna menyimpan informasi barang elektronik dalam satu tempat, memudahkan pengecekan masa garansi, serta mengurangi risiko lupa terhadap tanggal berakhirnya garansi. Dengan adanya program ini, pengguna dapat mengelola informasi garansi barang secara lebih teratur dan mudah.
